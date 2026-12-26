@@ -1,0 +1,24 @@
+src/renderer/state/AppContext.tsx
+  s_a5bc311d2cb1c2::t_917b9d34ca0c8b 661-666
+  s_a5bc311d2cb1c2::t_2dcd5abfa173d4 659-660,668
+electron/services/modManager.ts
+  s_a5bc311d2cb1c2::t_aff436cc31f7d9 1754-1756,1800,1804,3721-3723
+native/SilveriumRuntime/SilveriumRuntime.cpp
+  s_a5bc311d2cb1c2::t_bc9ad7ec816259 37,2301-2327,2669-2670,3285,3292-3296,3457-3478,3495,3503,3674
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "53a12e9e3a8f3b2d209a2c34d2fedfe3cfca7027",
+  "prompts": {},
+  "sessions": {
+    "s_a5bc311d2cb1c2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2afa4-0c4f-7de1-9db8-59a46a107532",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Wolfkid200444 <32025746+Wolfkid200444@users.noreply.github.com>"
+    }
+  }
+}
